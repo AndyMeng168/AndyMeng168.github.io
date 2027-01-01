@@ -1,0 +1,130 @@
+/* 极简清晰 · 零 JS · 语义化 HTML
+   参考 HalfA / Paul Graham / Derek Sivers 的结构与留白 */
+:root{
+  --bg:#fcfbf9;
+  --fg:#1e1d1a;
+  --muted:#6e6a62;
+  --line:#e6e2d9;
+  --accent:#9d4b2b;
+  --accent-soft:#f5ece6;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --w:720px;
+}
+/* 零 JS 深浅切换：勾选后整站换深色 */
+#theme-toggle{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+body:has(#theme-toggle:checked){
+  --bg:#171614;--fg:#ece9e2;--muted:#a19b90;--line:#33302b;--accent:#df8c62;--accent-soft:#32261f
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--fg);
+  font:16px/1.8 var(--sans);-webkit-font-smoothing:antialiased;
+}
+main,header.site,footer.site{max-width:var(--w);margin:0 auto;padding-left:24px;padding-right:24px}
+header.site{padding-top:32px;padding-bottom:20px;border-bottom:1px solid var(--line);
+  display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:16px}
+.brand{display:inline-flex;align-items:center;font:600 17px/1.4 var(--serif);color:var(--fg);text-decoration:none;border:0}
+.brand span:not(.avatar){font:11px/1 var(--mono);color:var(--muted);margin-left:8px;letter-spacing:.08em}
+.avatar{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;
+  border:1px solid var(--line);border-radius:50%;background:var(--accent-soft);color:var(--accent);
+  font:600 13px/1 var(--serif);letter-spacing:.04em;margin-right:10px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+nav a{font-size:14px;color:var(--muted);text-decoration:none;padding:2px 0;border-bottom:1px solid transparent}
+nav a:hover,nav a[aria-current="page"]{color:var(--fg);border-bottom-color:var(--accent)}
+.theme-label{font:11px/1.4 var(--mono);color:var(--muted);cursor:pointer;
+  border:1px solid var(--line);border-radius:999px;padding:4px 11px;user-select:none;white-space:nowrap}
+.theme-label:hover{color:var(--fg);border-color:var(--accent)}
+.theme-label .on{display:none}
+body:has(#theme-toggle:checked) .theme-label .off{display:none}
+body:has(#theme-toggle:checked) .theme-label .on{display:inline}
+main{padding-top:52px;padding-bottom:72px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.01em;line-height:1.3;margin:0}
+h1{font-size:clamp(30px,5vw,42px);margin-bottom:18px}
+h2{font-size:24px;margin:0 0 20px}
+h3{font-size:18px;margin:0 0 8px}
+p{margin:0 0 16px}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+a:hover{border-bottom-color:var(--accent)}
+.lead{font-size:18px;color:var(--muted);max-width:620px;margin-bottom:12px}
+.eyebrow{font:11px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.meta{font:12px/1.6 var(--mono);color:var(--muted)}
+section{margin-top:56px}
+section:first-child{margin-top:0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:22px}
+.sec-head h2{margin:0}
+.sec-head a{font-size:13px;white-space:nowrap}
+/* 进度条：数字与日期是给人和 AI 的硬事实 */
+.progress-list{list-style:none;padding:0;margin:0}
+.progress-list li{padding:16px 0;border-bottom:1px solid var(--line)}
+.progress-list li:last-child{border-bottom:0}
+.progress-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:9px}
+.progress-name{font-size:15px;font-weight:600}
+.progress-num{font:12px/1 var(--mono);color:var(--accent);white-space:nowrap}
+.bar{height:3px;background:var(--line);border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:2px}
+.progress-note{font-size:13px;color:var(--muted);margin-top:7px}
+/* 作品与文章列表 */
+.item{padding:20px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:8px}
+.item-head h3{margin:0}
+.item p{font-size:14.5px;margin:0 0 8px}
+.item p:last-child{margin-bottom:0}
+.item .label{font:11px var(--mono);color:var(--muted);letter-spacing:.04em}
+.field{margin:0 0 8px;font-size:14.5px}
+.field b{font:600 12px var(--mono);color:var(--accent);margin-right:8px;letter-spacing:.04em}
+.date{font:12px var(--mono);color:var(--muted);white-space:nowrap}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:baseline;gap:12px}
+.list li:last-child{border-bottom:0}
+.list .title{flex:1;min-width:220px;font-size:15.5px;font-weight:600}
+.tag{display:inline-block;font:11px/1.4 var(--mono);color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:4px}
+.tag.demo{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{padding:12px 0 12px 96px;position:relative;border-bottom:1px solid var(--line);font-size:14.5px}
+.timeline li:last-child{border-bottom:0}
+.timeline .date{position:absolute;left:0;top:14px}
+.callout{background:var(--accent-soft);border-left:2px solid var(--accent);padding:16px 20px;margin:24px 0;font-size:14.5px}
+.callout p:last-child{margin:0}
+.contact{display:flex;flex-wrap:wrap;gap:18px;font-size:14px;margin-top:10px}
+footer.site{max-width:var(--w);border-top:1px solid var(--line);padding-top:22px;padding-bottom:40px;
+  font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.placeholder{background:var(--accent-soft);padding:0 3px;border-radius:2px}
+/* 跑步足迹 */
+.footprint-big{font:700 46px/1 var(--serif);color:var(--accent);margin-bottom:6px}
+.footprint-sub{font:12px/1.6 var(--mono);color:var(--muted);margin-bottom:18px}
+.footprint-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin:0 0 18px}
+.footprint-grid span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;
+  border:1px solid var(--line);background:var(--accent-soft);color:var(--accent);
+  font:600 12px/1 var(--mono);border-radius:4px}
+/* 每日拆书 */
+.daily-card{border:1px solid var(--line);border-radius:4px;padding:20px 22px;margin-bottom:18px}
+.daily-kicker{font:11px/1.4 var(--mono);letter-spacing:.08em;color:var(--accent);margin-bottom:8px}
+.daily-card h3{font-size:21px;margin:0 0 14px}
+.daily-streak{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:0 0 18px}
+.daily-streak span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;
+  border:1px dashed var(--line);color:var(--muted);font:11px/1 var(--mono);border-radius:4px}
+.daily-streak span.done{border-style:solid;border-color:color-mix(in srgb,var(--accent) 45%,var(--line));
+  background:var(--accent-soft);color:var(--accent);font-weight:600}
+/* 栏目卡片与微信二维码 */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.cards a{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:4px;
+  color:var(--fg);text-decoration:none}
+.cards a:hover{border-color:var(--accent)}
+.cards h3{margin:0 0 6px;font-size:17px}
+.cards p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.7}
+.qr{width:132px;height:132px;border:1px solid var(--line);border-radius:4px;display:block;margin:12px 0}
+@media(max-width:560px){
+  main{padding-top:34px}
+  header.site{padding-top:22px}
+  nav{gap:14px}
+  .timeline li{padding-left:0;padding-top:30px}
+  .timeline .date{top:8px}
+  .footprint-grid{grid-template-columns:repeat(4,1fr)}
+  .cards{grid-template-columns:1fr}
+}
