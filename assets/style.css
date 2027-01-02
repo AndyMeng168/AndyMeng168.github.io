@@ -356,6 +356,8 @@ main > *:nth-child(n+9){animation-delay:.48s}
   .lead{font-size:18px}
   h2{font-size:21px}
   body::after{background-size:24px 24px,160px 160px}
+  .eyebrow{white-space:nowrap;font-size:10px;letter-spacing:.075em;gap:7px}
+  .eyebrow::before{width:5px;height:5px}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
