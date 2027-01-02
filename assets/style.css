@@ -185,7 +185,6 @@ section:first-child{margin-top:0}
 .quotes li{display:block;padding:20px 0;border-bottom:1px solid var(--line)}
 .quotes li:last-child{border-bottom:0}
 .quotes .title{display:block;font-family:var(--serif);font-size:19px;line-height:1.72;font-weight:400;color:var(--fg)}
-.quotes .title::before{content:"\201C";color:var(--accent);font-family:var(--serif);font-size:1.5em;line-height:0;vertical-align:-.12em;margin-right:3px}
 .bar{height:3px;background:var(--line);border-radius:2px;overflow:hidden}
 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));border-radius:2px}
 .tag{
