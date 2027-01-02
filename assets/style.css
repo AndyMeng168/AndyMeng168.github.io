@@ -382,7 +382,9 @@ main > *:nth-child(n+9){animation-delay:.48s}
   .race-photo{border-radius:16px}
   .race-no{left:10px;top:10px;padding:4px 8px;font-size:10px}
   .race figcaption{padding-top:11px}
-  .race-city{font-size:15.5px}
+  .race-meta{flex-wrap:wrap;gap:2px 8px}
+  .race-city{font-size:14.5px;letter-spacing:.01em;min-width:0}
+  .race-date{font-size:9.5px;letter-spacing:.04em;white-space:nowrap;margin-left:auto}
   .race-line{font-size:14px;line-height:1.72}
   .quotes .title{font-size:17.5px}
   .timeline li{padding:30px 0 12px 0}
