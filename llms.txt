@@ -24,7 +24,6 @@ Base URL: https://andymeng168.github.io/
 - 每日拆书第 001 期 · 企业的职能、目标与责任（高级经济师工商管理第一章，2027-01-01）: /posts/2027-01-01-enterprise-functions.html
 
 ## 建站与元信息
-- 建站说明（技术栈、设计取舍、修改与部署方式）: /colophon.html
 - 站点地图: /sitemap.xml
 
 ## 联系方式
