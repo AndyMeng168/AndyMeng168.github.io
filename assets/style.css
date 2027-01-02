@@ -347,8 +347,8 @@ html:has(#theme-toggle:checked) .daily-streak span.done{
 .cards h3{margin:0 0 7px;font-size:18px}
 .cards p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.8}
 /* 首页首屏 */
-.hero h1{font-size:clamp(30px,3.6vw,40px);line-height:1.34;max-width:none}
-.hero h1 .hero-t1,.hero h1 .hero-t2{white-space:nowrap}
+.hero h1{font-size:clamp(13px,4.7vw,34px);line-height:1.4;max-width:none;white-space:nowrap}
+html[lang="en"] .hero h1{white-space:normal;font-size:clamp(26px,4vw,38px);line-height:1.3}
 .hero-sub{margin:2px 0 20px;font:12px/1.7 var(--mono);letter-spacing:.12em;color:var(--accent);opacity:.92}
 .hero-intro p{margin:0 0 12px}
 .hero-intro p:last-child{margin-bottom:0}
@@ -434,10 +434,9 @@ main > *:nth-child(n+9){animation-delay:.48s}
   .race-city{font-size:14.5px;letter-spacing:.01em;min-width:0}
   .race-date{font-size:9.5px;letter-spacing:.04em;white-space:nowrap;margin-left:auto}
   .race-line{font-size:14px;line-height:1.72}
-  .hero h1{font-size:clamp(19px,7vw,30px)}
-  .hero h1 .hero-t1,.hero h1 .hero-t2{display:block}
   .hero-actions{gap:10px}
   .hero-actions a{padding:9px 16px;font-size:13.5px}
+  .hero .lead{font-size:16px}
   .hero-quote{font-size:19px;padding:16px 2px}
   .traits{grid-template-columns:1fr;gap:11px}
   .traits li{padding:14px 16px 12px;border-radius:16px}
