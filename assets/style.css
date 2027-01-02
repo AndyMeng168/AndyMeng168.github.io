@@ -95,14 +95,14 @@ section:first-child{margin-top:0}
 footer.site{max-width:var(--w);border-top:1px solid var(--line);padding-top:22px;padding-bottom:40px;
   font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .placeholder{background:var(--accent-soft);padding:0 3px;border-radius:2px}
-/* 跑步足迹 */
+/* 健身旅行足迹 */
 .footprint-big{font:700 46px/1 var(--serif);color:var(--accent);margin-bottom:6px}
 .footprint-sub{font:12px/1.6 var(--mono);color:var(--muted);margin-bottom:18px}
 .footprint-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin:0 0 18px}
 .footprint-grid span{aspect-ratio:1;display:flex;align-items:center;justify-content:center;
   border:1px solid var(--line);background:var(--accent-soft);color:var(--accent);
   font:600 12px/1 var(--mono);border-radius:4px}
-/* 每日拆书 */
+/* 知识拆解 */
 .daily-card{border:1px solid var(--line);border-radius:4px;padding:20px 22px;margin-bottom:18px}
 .daily-kicker{font:11px/1.4 var(--mono);letter-spacing:.08em;color:var(--accent);margin-bottom:8px}
 .daily-card h3{font-size:21px;margin:0 0 14px}
