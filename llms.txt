@@ -45,4 +45,21 @@ Base URL: https://andymeng168.github.io/
 - 维护方式: 不设更新 KPI，只记已经发生的事实，不设完成率与目标日期
 - 站点创建日期: 2027-01-01
 - 最后更新: 2027-01-02
-- 语言: 中文
+- 语言: 中文（默认）/ English（/en/）
+- 双语说明: 全站每个页面都有对应的英文版，路径为原路径前加 /en/（如 /en/index.html、/en/posts/2027-01-02-strategic-environment.html），中英文页面用 hreflang 互相标注
+
+## English version
+Every page on this site has an English counterpart under /en/ with the same path (e.g. /en/index.html, /en/daily.html, /en/posts/2027-01-02-strategic-environment.html). Language switch links sit in the top navigation; each page declares hreflang alternates for zh-CN and en.
+
+- Home: /en/index.html
+- About: /en/about.html
+- Now: /en/now.html
+- Projects: /en/work.html
+- Daily Breakdown: /en/daily.html
+- Textbook Breakdown: /en/reading.html
+- AI Lab: /en/ai-lab.html
+- Running & Travel: /en/running.html
+- Notes: /en/writing.html
+- Posts: /en/posts/2027-01-01-building-a-site.html, /en/posts/2027-01-01-running.html, /en/posts/2027-01-01-review.html, /en/posts/2027-01-01-enterprise-functions.html, /en/posts/2027-01-02-strategic-environment.html
+
+About (English summary): Andy Meng works in regional To-B IT sales management in Hunan, China, mainly serving universities, and also covering K-12 and government/enterprise clients. Since 2016 he has done university and enterprise IT sales management at a listed company; before that, five years in IT at a state-owned enterprise (2008-2013) and three years at an information security company (2013-2016). The site records only what has already happened, with no completion rates or target dates: 40 Dedao app courses finished in 2026, 8 half marathons in 2026, a weekly review (week 1), short notes (note 1), and a daily knowledge breakdown (day 2) for the Senior Economist exam, which he plans to pass in 2027. He does not publish client school names, contract values, or bidding details.

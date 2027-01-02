@@ -1,17 +1,199 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://andymeng168.github.io/index.html</loc><lastmod>2027-01-02</lastmod><priority>1.0</priority></url>
-  <url><loc>https://andymeng168.github.io/about.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://andymeng168.github.io/now.html</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://andymeng168.github.io/work.html</loc><lastmod>2027-01-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://andymeng168.github.io/daily.html</loc><lastmod>2027-01-02</lastmod><priority>0.9</priority></url>
-  <url><loc>https://andymeng168.github.io/reading.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://andymeng168.github.io/ai-lab.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://andymeng168.github.io/running.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
-  <url><loc>https://andymeng168.github.io/writing.html</loc><lastmod>2027-01-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://andymeng168.github.io/posts/2027-01-01-building-a-site.html</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://andymeng168.github.io/posts/2027-01-01-running.html</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://andymeng168.github.io/posts/2027-01-01-review.html</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://andymeng168.github.io/posts/2027-01-01-enterprise-functions.html</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://andymeng168.github.io/posts/2027-01-02-strategic-environment.html</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://andymeng168.github.io/index.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/index.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/index.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/index.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/about.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/about.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/about.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/about.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/now.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/now.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/now.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/now.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/now.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/now.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/work.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/work.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/work.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/work.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/work.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/work.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/daily.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/daily.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/daily.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/daily.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/daily.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/daily.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/reading.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/reading.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/reading.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/reading.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/reading.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/ai-lab.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/ai-lab.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/ai-lab.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/ai-lab.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/ai-lab.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/ai-lab.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/running.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/running.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/running.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/running.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/running.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/running.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/writing.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/writing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/writing.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/writing.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/writing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/writing.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/posts/2027-01-01-building-a-site.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/posts/2027-01-01-building-a-site.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/posts/2027-01-01-building-a-site.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/posts/2027-01-01-building-a-site.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/posts/2027-01-01-building-a-site.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/posts/2027-01-01-building-a-site.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/posts/2027-01-01-running.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/posts/2027-01-01-running.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/posts/2027-01-01-running.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/posts/2027-01-01-running.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/posts/2027-01-01-running.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/posts/2027-01-01-running.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/posts/2027-01-01-review.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/posts/2027-01-01-review.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/posts/2027-01-01-review.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/posts/2027-01-01-review.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/posts/2027-01-01-review.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/posts/2027-01-01-review.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/posts/2027-01-01-enterprise-functions.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/posts/2027-01-01-enterprise-functions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/posts/2027-01-01-enterprise-functions.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/posts/2027-01-01-enterprise-functions.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/posts/2027-01-01-enterprise-functions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/posts/2027-01-01-enterprise-functions.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/posts/2027-01-02-strategic-environment.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/posts/2027-01-02-strategic-environment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/posts/2027-01-02-strategic-environment.html"/>
+  </url>
+  <url>
+    <loc>https://andymeng168.github.io/en/posts/2027-01-02-strategic-environment.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://andymeng168.github.io/posts/2027-01-02-strategic-environment.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://andymeng168.github.io/en/posts/2027-01-02-strategic-environment.html"/>
+  </url>
 </urlset>
