@@ -15,7 +15,7 @@
   --glow-a:rgba(232,196,152,.24);
   --glow-b:rgba(96,196,184,.17);
   --glow-c:rgba(170,120,190,.10);
-  --dot:rgba(242,222,192,.22);
+  --dot:rgba(242,222,192,.15);
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;
   --serif:Georgia,"Iowan Old Style","Palatino Linotype","Songti SC","Noto Serif SC","Noto Serif CJK SC","Source Han Serif SC","Source Han Serif CN",SimSun,"STSong",serif;
   --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;
@@ -37,7 +37,7 @@ html:has(#theme-toggle:checked){
   --glow-a:rgba(240,206,162,.26);
   --glow-b:rgba(110,200,190,.18);
   --glow-c:rgba(210,170,120,.22);
-  --dot:rgba(120,85,40,.16);
+  --dot:rgba(120,85,40,.11);
   color-scheme:light;
 }
 /* 零 JS 主题开关：勾选 = 浅色 */
@@ -60,11 +60,11 @@ body::before{
 body::after{
   content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   background-image:
-    radial-gradient(circle at 1px 1px,var(--dot) 1.15px,transparent 1.55px),
+    radial-gradient(circle at 1px 1px,var(--dot) 1.1px,transparent 1.48px),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.045'/%3E%3C/svg%3E");
   background-size:28px 28px, 160px 160px;
-  -webkit-mask-image:radial-gradient(ellipse 100% 96% at 50% 0%,#000 42%,transparent 100%);
-  mask-image:radial-gradient(ellipse 100% 96% at 50% 0%,#000 42%,transparent 100%);
+  -webkit-mask-image:radial-gradient(ellipse 100% 92% at 50% 0%,#000 38%,transparent 98%);
+  mask-image:radial-gradient(ellipse 100% 92% at 50% 0%,#000 38%,transparent 98%);
 }
 ::selection{background:color-mix(in srgb,var(--accent) 36%,transparent);color:var(--fg)}
 ::-webkit-scrollbar{width:10px;height:10px}
