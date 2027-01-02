@@ -373,7 +373,6 @@ html[lang="en"] .hero h1{white-space:normal;font-size:clamp(26px,4vw,38px);line-
   border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong);
   padding:20px 2px;margin:28px 0 0;
 }
-.hero-quote::before{content:"\201C";color:var(--accent);font-size:1.6em;line-height:0;vertical-align:-.2em;margin-right:6px}
 
 /* 关于页 · 我是谁 */
 .traits{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;list-style:none;padding:0;margin:18px 0 4px;counter-reset:trait}
