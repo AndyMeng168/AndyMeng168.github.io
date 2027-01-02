@@ -47,7 +47,7 @@
 
 <main>
   <section>
-    <div class="eyebrow">AI 实验室 · 更新于 2027-01-01</div>
+    <div class="eyebrow">AI 实验室 · 更新于 2027-01-02</div>
     <h1>AI 实验室</h1>
     <p class="lead">试了什么、成了什么、花了多少钱。还在摸索，如实记。</p>
   </section>
@@ -59,8 +59,84 @@
   </section>
 
   <section>
+    <div class="sec-head"><h2>案例 001 · 个人网站</h2><span class="date">2027-01-01 → 01-02</span></div>
+    <p>跨年那晚听罗振宇的演讲，说到个人网站特别有必要。第二天下午坐下来，第一句话是让 AI 先全网搜一遍：做得好的个人网站长什么样。它搜完给了一份蓝图，我说按这个来，第一版站就出来了。</p>
+    <p>没急着上线。先让它反过来采访我——做什么的、在学什么、跑过几场半马、今年要考什么——一问一答，把示例里的占位全换成真话。然后是两天里最长的一段：两轮外观改版、全站中英双语、八图相册、全站查错，我指哪儿它改哪儿。到第二天下午一点多，站点推上了 GitHub Pages。下面按「试了什么、成了什么、花了多少 Token」记下来。</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>试了什么</h2></div>
+    <ul class="list">
+      <li><span class="title">先做功课再动手：全网看优秀个人网站，出一份建站蓝图</span><span class="label">调研 → 方案</span></li>
+      <li><span class="title">第一版站：首页、栏目、视觉一次搭起来，不用框架、不用构建</span><span class="label">纯静态</span></li>
+      <li><span class="title">采访式填资料：让 AI 反过来采访我，二十来个问题换成真实内容</span><span class="label">占位符清零</span></li>
+      <li><span class="title">边改边推：GitHub Pages 上线，令牌授权断断续续试了几次才通</span><span class="label">权限漏勾、旧令牌失效</span></li>
+      <li><span class="title">全站中英双语：14 个英文镜像页、hreflang、sitemap 28 条</span><span class="label">28 页</span></li>
+      <li><span class="title">UI 推倒重来两轮：深色科技风，换成暖墨 + 香槟金 + 衬线标题</span><span class="label">金调淡、标题收小、点阵 .22 → .10</span></li>
+      <li><span class="title">跑步页改八图相册：8 张照片转正、压缩、逐场补一句话</span><span class="label">每张约 100–260 KB</span></li>
+      <li><span class="title">全站体检：28 页 × 27 档宽度查横向溢出</span><span class="label">修掉 360px 的 1px、极窄屏英文眉标</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>成了什么</h2><span class="date">andymeng168.github.io</span></div>
+    <ul class="list">
+      <li><span class="title">个人站上线：28 页（中文 14、英文 14），零 JS、零依赖</span><span class="label">一份 CSS，:has 切深浅色</span></li>
+      <li><span class="title">八场半马相册：每场一张照片、城市、日期、一句话</span><span class="label">8 张图，合计不到 1.8 MB</span></li>
+      <li><span class="title">内容：知识拆解 2 期、长文 5 篇（中英各一版），AI 实验室开栏</span><span class="label">内容</span></li>
+      <li><span class="title">发布配套：AM 图标、分享卡片、sitemap 28 条、llms.txt、robots.txt</span><span class="label">能被搜到、能被 AI 读懂</span></li>
+      <li><span class="title">还没满的：项目实战、教材拆解、AI 实验室的下一笔</span><span class="label">接着填</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>花了多少 Token</h2><span class="date">按本机调用记录累加，四舍五入</span></div>
+    <ul class="progress-list">
+      <li>
+        <div class="progress-top"><span class="progress-name">两天合计</span><span class="progress-num">7,886 万 Token</span></div>
+        <div class="progress-note">输入 7,836 万 + 输出 49.5 万</div>
+      </li>
+      <li>
+        <div class="progress-top"><span class="progress-name">模型调用</span><span class="progress-num">725 次</span></div>
+        <div class="progress-note">01-01 有 188 次，01-02 有 537 次</div>
+      </li>
+      <li>
+        <div class="progress-top"><span class="progress-name">平均每次调用</span><span class="progress-num">输入 10.8 万 / 输出 682</span></div>
+        <div class="progress-note">输入是每轮重发的上下文</div>
+      </li>
+      <li>
+        <div class="progress-top"><span class="progress-name">输出占比</span><span class="progress-num">0.6%</span></div>
+        <div class="progress-note">真正生成的字只有 49.5 万 Token</div>
+      </li>
+    </ul>
+    <p class="progress-note">按天</p>
+    <ul class="list">
+      <li><span class="title">01-01</span><span class="label">输入 1,980 万 · 输出 16.5 万 · 188 次调用</span></li>
+      <li><span class="title">01-02</span><span class="label">输入 5,856 万 · 输出 33.0 万 · 537 次调用</span></li>
+    </ul>
+    <p class="progress-note">按模型</p>
+    <ul class="list">
+      <li><span class="title">deepseek-v4.1-flash</span><span class="label">427 次 · 输入 4,560 万 · 输出 29.1 万</span></li>
+      <li><span class="title">hy4.1-flash</span><span class="label">287 次 · 输入 3,205 万 · 输出 19.0 万</span></li>
+      <li><span class="title">fast-model</span><span class="label">11 次 · 输入 71 万 · 输出 1.3 万</span></li>
+    </ul>
+    <p>大头是输入：每次调用都要把前面的对话重发一遍，725 次累下来 7,836 万 Token，真正写出来的字只有 49.5 万。所以想省 Token，不是让它少写，而是别让对话拖太长——中间几次压缩上下文，就是为了这个。数字来自本机留下的每次调用记录；和账单对不上的话，以账单为准。</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>还要摸索</h2></div>
+    <ul class="list">
+      <li><span class="title">把这笔账折成钱：按模型单价算一下，才知道哪些活值得交给 AI</span><span class="label">下一步</span></li>
+      <li><span class="title">省上下文：资料放进文件让它自己查，别整段带着走</span><span class="label">99.4% 的 Token 花在重发</span></li>
+      <li><span class="title">记下省了多少时间：这次是一天半做出一个站，下次记清差多少</span><span class="label">还没算</span></li>
+      <li><span class="title">每周复盘、随手记整理，也试着交一部分给它</span><span class="label">待试</span></li>
+    </ul>
+  </section>
+
+  <section>
     <div class="sec-head"><h2>更新记录</h2></div>
     <ul class="timeline">
+      <li><span class="date">2027-01-02</span>案例 001：两天做出并上线个人网站，记下过程、结果与 Token 账——725 次调用、约 7,886 万 Token。</li>
       <li><span class="date">2027-01-01</span>开栏，开始记录用 AI 处理日常工作的过程与成本。</li>
     </ul>
   </section>

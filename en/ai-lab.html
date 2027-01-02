@@ -47,7 +47,7 @@
 
 <main>
   <section>
-    <div class="eyebrow">AI Lab · Updated 2027-01-01</div>
+    <div class="eyebrow">AI Lab · Updated 2027-01-02</div>
     <h1>AI Lab</h1>
     <p class="lead">What I tried, what worked, what it cost. Still learning, recorded honestly.</p>
   </section>
@@ -59,8 +59,84 @@
   </section>
 
   <section>
+    <div class="sec-head"><h2>Case 001 · Personal site</h2><span class="date">2027-01-01 → 01-02</span></div>
+    <p>On New Year's Eve a talk made the case that a personal website is essential. The next afternoon I sat down and gave AI its first task: search the web for what the best personal sites look like. It came back with a blueprint; I said go, and the first version went up.</p>
+    <p>I didn't rush to publish. First I had it interview me instead — what I do, what I'm studying, how many half marathons I've run, which exam I'm sitting this year — one question at a time, until every placeholder was real. Then came the longest stretch of the two days: two rounds of redesign, a full bilingual mirror, a photo gallery, a site-wide overflow check. I pointed, it fixed. By just past one the next afternoon the site was on GitHub Pages. Below is the record in three parts: what I tried, what worked, what it cost in tokens.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>What I tried</h2></div>
+    <ul class="list">
+      <li><span class="title">Research first: sweep the best personal sites online, then a blueprint</span><span class="label">research → plan</span></li>
+      <li><span class="title">First version: home, sections and look in one go — no framework, no build step</span><span class="label">plain static</span></li>
+      <li><span class="title">AI interviews me: twenty-odd questions that swap placeholder text for real content</span><span class="label">no placeholders left</span></li>
+      <li><span class="title">Ship as we go: GitHub Pages, after a few token permissions finally went through</span><span class="label">missed scopes, expired tokens</span></li>
+      <li><span class="title">Bilingual site: 14 English mirror pages, hreflang, 28 sitemap entries</span><span class="label">28 pages</span></li>
+      <li><span class="title">Two full UI rewrites: a dark tech skin, then warm ink + champagne gold + serif titles</span><span class="label">gold lighter, headings smaller, dot grid .22 → .10</span></li>
+      <li><span class="title">Race page → photo gallery: eight photos straightened, compressed, one line each</span><span class="label">about 100–260 KB per photo</span></li>
+      <li><span class="title">Site-wide sweep: 28 pages × 27 widths for horizontal overflow</span><span class="label">fixed a 1px at 360px and the eyebrow on very narrow screens</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>What worked</h2><span class="date">andymeng168.github.io</span></div>
+    <ul class="list">
+      <li><span class="title">The site is live: 28 pages (14 Chinese, 14 English), zero JS, zero dependencies</span><span class="label">one CSS file; :has switches dark/light</span></li>
+      <li><span class="title">Eight half marathon gallery: one photo, city, date and one line for each</span><span class="label">8 photos, under 1.8 MB in total</span></li>
+      <li><span class="title">Content: 2 Daily Breakdown issues, 5 long posts (both languages), AI Lab opened</span><span class="label">content</span></li>
+      <li><span class="title">Publishing kit: AM icon, share card, 28 sitemap entries, llms.txt, robots.txt</span><span class="label">findable, readable by AI</span></li>
+      <li><span class="title">Still empty: Project Notes, Textbook Breakdown, the next entry here</span><span class="label">to be filled</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>What it cost in tokens</h2><span class="date">summed from local call logs, rounded</span></div>
+    <ul class="progress-list">
+      <li>
+        <div class="progress-top"><span class="progress-name">Two-day total</span><span class="progress-num">78.86M tokens</span></div>
+        <div class="progress-note">78.36M input + 494.6K output</div>
+      </li>
+      <li>
+        <div class="progress-top"><span class="progress-name">Model calls</span><span class="progress-num">725</span></div>
+        <div class="progress-note">188 on 01-01, 537 on 01-02</div>
+      </li>
+      <li>
+        <div class="progress-top"><span class="progress-name">Average per call</span><span class="progress-num">108K in / 682 out</span></div>
+        <div class="progress-note">input is the context resent every turn</div>
+      </li>
+      <li>
+        <div class="progress-top"><span class="progress-name">Output share</span><span class="progress-num">0.6%</span></div>
+        <div class="progress-note">only 494.6K tokens of generated text</div>
+      </li>
+    </ul>
+    <p class="progress-note">By day</p>
+    <ul class="list">
+      <li><span class="title">01-01</span><span class="label">19.80M in · 164.7K out · 188 calls</span></li>
+      <li><span class="title">01-02</span><span class="label">58.56M in · 329.9K out · 537 calls</span></li>
+    </ul>
+    <p class="progress-note">By model</p>
+    <ul class="list">
+      <li><span class="title">deepseek-v4.1-flash</span><span class="label">427 calls · 45.60M in · 290.7K out</span></li>
+      <li><span class="title">hy4.1-flash</span><span class="label">287 calls · 32.05M in · 190.5K out</span></li>
+      <li><span class="title">fast-model</span><span class="label">11 calls · 710.8K in · 13.5K out</span></li>
+    </ul>
+    <p>Nearly all of it is input: every call resends the conversation so far, so 725 calls add up to 78.36M tokens, while the text actually generated is only 494.6K. Cutting the bill isn't about writing less — it's about not letting the thread grow too long (we compacted the context a few times for exactly this). Figures come from the call logs kept on this machine; if they differ from the bill, the bill wins.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>Still figuring out</h2></div>
+    <ul class="list">
+      <li><span class="title">Turn the token bill into money: price it by model to see which jobs are worth handing to AI</span><span class="label">next</span></li>
+      <li><span class="title">Use less context: keep reference material in files for it to look up, not in the thread</span><span class="label">99.4% goes to resending</span></li>
+      <li><span class="title">Log the time saved: a day and a half for a site this time; write down the gap next time</span><span class="label">not measured yet</span></li>
+      <li><span class="title">Try handing weekly reviews and turning notes into posts to it as well</span><span class="label">to test</span></li>
+    </ul>
+  </section>
+
+  <section>
     <div class="sec-head"><h2>Changelog</h2></div>
     <ul class="timeline">
+      <li><span class="date">2027-01-02</span>Case 001: a personal site built and shipped in two days — process, result and the token bill (725 calls, ~78.9M tokens).</li>
       <li><span class="date">2027-01-01</span>Column started; began recording the process and cost of using AI in daily work.</li>
     </ul>
   </section>
