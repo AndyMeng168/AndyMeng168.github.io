@@ -346,6 +346,32 @@ html:has(#theme-toggle:checked) .daily-streak span.done{
 }
 .cards h3{margin:0 0 7px;font-size:18px}
 .cards p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.8}
+/* 关于页 · 我是谁 */
+.traits{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;list-style:none;padding:0;margin:18px 0 4px;counter-reset:trait}
+.traits li{
+  counter-increment:trait;position:relative;overflow:hidden;padding:16px 20px 14px;border:1px solid var(--line);border-radius:18px;
+  background:linear-gradient(165deg,var(--card-hi),var(--card));
+  box-shadow:inset 0 1px 0 rgba(255,244,228,.07);
+}
+.traits li::after{
+  content:"";position:absolute;top:0;left:18px;right:18px;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent) 45%,transparent),transparent);opacity:.6;
+}
+.traits li::before{
+  content:"0" counter(trait);display:block;margin-bottom:7px;
+  font:11px/1 var(--mono);letter-spacing:.14em;color:var(--accent);opacity:.8;
+}
+.traits .t-title{display:block;font-family:var(--serif);font-size:17px;color:var(--fg);margin-bottom:4px}
+.traits .t-desc{display:block;font-size:13.5px;color:var(--muted);line-height:1.8}
+.traits li:nth-child(5){grid-column:1/-1}
+.belief{
+  font-family:var(--serif);font-size:clamp(19px,3vw,22px);line-height:1.72;color:var(--fg);
+  border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong);
+  padding:20px 2px;margin:26px 0 12px;
+}
+.belief::before{content:"\201C";color:var(--accent);font-size:1.7em;line-height:0;vertical-align:-.2em;margin-right:6px}
+.belief::after{content:"\201D";color:var(--accent);font-size:1.7em;line-height:0;vertical-align:-.2em;margin-left:4px}
+
 /* 二维码 */
 .qr{
   width:132px;height:132px;display:block;margin:14px 0;padding:8px;box-sizing:content-box;
@@ -386,6 +412,10 @@ main > *:nth-child(n+9){animation-delay:.48s}
   .race-city{font-size:14.5px;letter-spacing:.01em;min-width:0}
   .race-date{font-size:9.5px;letter-spacing:.04em;white-space:nowrap;margin-left:auto}
   .race-line{font-size:14px;line-height:1.72}
+  .traits{grid-template-columns:1fr;gap:11px}
+  .traits li{padding:14px 16px 12px;border-radius:16px}
+  .traits li:nth-child(5){grid-column:auto}
+  .belief{font-size:18px;padding:16px 2px}
   .quotes .title{font-size:17.5px}
   .timeline li{padding:30px 0 12px 0}
   .timeline .date{top:12px}
