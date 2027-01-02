@@ -346,6 +346,28 @@ html:has(#theme-toggle:checked) .daily-streak span.done{
 }
 .cards h3{margin:0 0 7px;font-size:18px}
 .cards p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.8}
+/* 首页首屏 */
+.hero h1{font-size:clamp(30px,3.6vw,40px);line-height:1.34;max-width:none}
+.hero h1 .hero-t1,.hero h1 .hero-t2{white-space:nowrap}
+.hero-sub{margin:2px 0 20px;font:12px/1.7 var(--mono);letter-spacing:.12em;color:var(--accent);opacity:.92}
+.hero-intro p{margin:0 0 12px}
+.hero-intro p:last-child{margin-bottom:0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}
+.hero-actions a{
+  display:inline-flex;align-items:center;gap:8px;padding:10px 21px;border-radius:999px;
+  border:1px solid var(--line-strong);color:var(--fg);text-decoration:none;font-size:14px;line-height:1.4;
+  background:var(--card);transition:border-color .25s,background .25s,transform .25s,box-shadow .25s;
+}
+.hero-actions a:hover{border-color:var(--accent);background:var(--card-hi);transform:translateY(-2px);box-shadow:0 14px 34px -22px var(--accent)}
+.hero-actions a.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:600}
+.hero-actions a.primary:hover{background:color-mix(in srgb,var(--accent) 86%,#fff);box-shadow:0 16px 38px -20px var(--accent)}
+.hero-quote{
+  font-family:var(--serif);font-size:clamp(20px,3.2vw,25px);line-height:1.65;color:var(--fg);
+  border-top:1px solid var(--line-strong);border-bottom:1px solid var(--line-strong);
+  padding:20px 2px;margin:28px 0 0;
+}
+.hero-quote::before{content:"\201C";color:var(--accent);font-size:1.6em;line-height:0;vertical-align:-.2em;margin-right:6px}
+
 /* 关于页 · 我是谁 */
 .traits{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;list-style:none;padding:0;margin:18px 0 4px;counter-reset:trait}
 .traits li{
@@ -412,6 +434,11 @@ main > *:nth-child(n+9){animation-delay:.48s}
   .race-city{font-size:14.5px;letter-spacing:.01em;min-width:0}
   .race-date{font-size:9.5px;letter-spacing:.04em;white-space:nowrap;margin-left:auto}
   .race-line{font-size:14px;line-height:1.72}
+  .hero h1{font-size:clamp(19px,7vw,30px)}
+  .hero h1 .hero-t1,.hero h1 .hero-t2{display:block}
+  .hero-actions{gap:10px}
+  .hero-actions a{padding:9px 16px;font-size:13.5px}
+  .hero-quote{font-size:19px;padding:16px 2px}
   .traits{grid-template-columns:1fr;gap:11px}
   .traits li{padding:14px 16px 12px;border-radius:16px}
   .traits li:nth-child(5){grid-column:auto}
