@@ -397,6 +397,11 @@ main > *:nth-child(n+9){animation-delay:.48s}
   .eyebrow{white-space:nowrap;font-size:10px;letter-spacing:.075em;gap:7px}
   .eyebrow::before{width:5px;height:5px}
 }
+@media(max-width:339px){
+  .eyebrow{white-space:normal;font-size:9.5px;letter-spacing:.05em;line-height:1.55;align-items:flex-start;gap:6px}
+  .eyebrow::before{margin-top:.5em}
+  .progress-num{white-space:normal;line-height:1.35}
+}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
